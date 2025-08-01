@@ -1,0 +1,239 @@
+ul li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+.navbar-collapse {
+  flex-grow: 0;
+}
+.navbar-brand {
+  color: white;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 34px;
+}
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+.nav-link {
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+.nav-item {
+  position: relative;
+}
+.nav-item::before {
+  content: "";
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  left: 8px;
+  bottom: -4px;
+  transition: all 0.5s;
+}
+.nav-item:hover::before {
+  width: 80%;
+}
+.navbar-nav .nav-link:hover {
+  color: white !important;
+  background-color: transparent !important;
+}
+
+.active::before {
+  content: "";
+  width: 80%;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  left: 8px;
+  bottom: -4px;
+}
+
+.navbar-toggler-icon {
+  background-image: none;
+}
+.navbar-toggler-icon i {
+  color: white;
+  font-size: 24px;
+}
+#home {
+  background: linear-gradient(rgba(0, 0, 0, 0.422), rgba(0, 0, 0, 0.422)),
+    url(../imgs/divo01.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  text-align: center;
+  position: relative;
+  z-index: -3;
+  height: 100vh;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  z-index: -1;
+}
+#home h1 {
+  color: white;
+  font-weight: 600;
+  font-size: 72px;
+  line-height: 86px;
+}
+#home span {
+  color: white;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 60px;
+}
+/* =========================== */
+.data ul li {
+  padding: 7px 0;
+}
+h2 {
+  position: relative;
+}
+#home .fcon {
+  border-radius: 9999px;
+  z-index: 99999;
+  padding: 2px 9px;
+  color: white;
+  background-color: #0078ff;
+  font-size: 30px;
+}
+.first::after {
+  width: 100px;
+  height: 5px;
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  background-color: #0078ff;
+}
+.main::after {
+  width: 50px;
+  height: 5px;
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -4px;
+  background-color: #0078ff;
+}
+.txt {
+  font-size: 20px;
+  line-height: 30px;
+  color: rgb(78, 78, 78);
+  font-weight: 300;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: 10px;
+  width: 80px;
+  height: 80px;
+  font-size: 40px;
+  line-height: 0;
+}
+.numbers {
+  background-image: linear-gradient(#0077ff7a, #0077ff7c),
+    url(../imgs/divo03.jpg);
+  z-index: -3;
+  background-size: cover;
+}
+.card img {
+  transition: all 1s;
+}
+#Portfolio .card:hover img {
+  transform: scale(1.2);
+}
+
+.carousel-inner {
+  background-image: linear-gradient(#0077ff7a, #0077ff7c),
+    url(../imgs/divo10.jpg);
+  z-index: -3;
+  background-size: cover;
+  background-position: center center;
+}
+.www {
+  width: 20%;
+}
+#Blog .card::after {
+  content: "Travel";
+  padding: 2.5px 10px;
+  border-radius: 5px;
+  background-color: #0078ff;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, 50%);
+}
+
+#Contact .cont::after {
+  width: 100px;
+  height: 5px;
+  content: "";
+  position: absolute;
+  left: 0%;
+
+  bottom: -8px;
+  background-color: #0078ff;
+}
+#Contact {
+  background-image: linear-gradient(#0077ff77, #0077ffea),
+    url(../imgs/divo10.jpg);
+  z-index: -3;
+  background-size: cover;
+  background-position: center center;
+}
+.bordr {
+  color: black;
+  padding: 12px;
+  box-sizing: content-box;
+  border: 5px solid #0078ff;
+  transition: all 0.5s;
+}
+.bordr:hover {
+  box-sizing: content-box;
+  border: 5px solid #b1d4fd;
+  background-color: #0078ff;
+  color: white;
+}
+.serv_bord {
+  width: fit-content;
+  box-sizing: content-box;
+  border: 8px solid rgb(226, 226, 226);
+  padding: 3px 12px;
+  border-radius: 9999px;
+  font-size: 40px;
+}
+.fz {
+  font-size: 30px;
+}
+
+.bccc {
+  background-color: rgb(245, 245, 245);
+}
+.ff {
+  width: fit-content;
+  background-color: #0078ff;
+}
+.fff {
+  background-color: #0078ff;
+}
+.ss {
+  color: #0078ff;
+}
